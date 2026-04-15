@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Soyal Final Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🚀 Soyal Portfolio</h1>
+    <button onclick="toggleMode()">🌙</button>
+</header>
+
+<section class="profile">
+          <img src="https://i.ibb.co/N215rnMt/IMG-20260307-170836-632.webp" alt="My Image" width="300"> 
+          
+         <h2>Soyal Nadaf</h2>
+    <p>BCA 2nd Year</p>
+</section>
+
+<section class="card">
+    <h2>💻 Skills</h2>
+    <p>Java | Python | Web Dev | C | C++ | DBMS</p>
+</section>
+
+<!-- To-Do -->
+<section class="card">
+    <h2>📝 To-Do</h2>
+    <input id="taskInput">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+</section>
+
+<!-- Weather -->
+<section class="card">
+    <h2>🌤 Weather</h2>
+    <input id="city" placeholder="Enter city">
+    <button onclick="getWeather()">Search</button>
+    <h3 id="cityName"></h3>
+    <p id="temp"></p>
+</section>
+
+<footer>
+    <p>Made by Soyal 💻</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
